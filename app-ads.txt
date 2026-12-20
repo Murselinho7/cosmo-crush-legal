@@ -6,4 +6,5 @@
 #
 # Bu dosyayı Play Console ve App Store Connect'te tanımlı geliştirici web sitesinin kök dizinine yükleyin.
 # pub-XXXXXXXXXXXXXXXX kısmını AdMob panelindeki gerçek Yayıncı Kimliğinizle değiştirin.
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-5366826367732358, DIRECT, f08c47fec0942fa0
+```[cite: 1, 3]
