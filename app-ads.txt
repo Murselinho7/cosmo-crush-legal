@@ -1,10 +1,1 @@
-# Cosmo Crash (MSK Studios) — Authorized Sellers for Apps (app-ads.txt)
-# Place this file at the root of your developer website listed in Google Play Console & App Store Connect
-# (e.g. https://mskstudios.github.io/app-ads.txt).
-# Replace pub-XXXXXXXXXXXXXXXX with your real AdMob Publisher ID from AdMob > Settings > Account Information.
-# Keep the Google certification authority ID (f08c47fec0942fa0) unchanged.
-#
-# Bu dosyayı Play Console ve App Store Connect'te tanımlı geliştirici web sitesinin kök dizinine yükleyin.
-# pub-XXXXXXXXXXXXXXXX kısmını AdMob panelindeki gerçek Yayıncı Kimliğinizle değiştirin.
 google.com, pub-5366826367732358, DIRECT, f08c47fec0942fa0
-```[cite: 1, 3]
